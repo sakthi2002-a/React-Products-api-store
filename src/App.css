@@ -1,0 +1,216 @@
+/* table,tr,td{
+    border: 1px solid rgb(27, 27, 27);
+    border-collapse: collapse;
+    margin: 50px 550px;
+    padding: 20px 20px;background-color: rgb(55, 14, 238);
+    
+}
+thead{
+    color: rgb(89, 230, 7);
+    
+} */
+
+/* !---------------------------------------------- */
+/* !Task */
+
+/* #box1{
+   
+    background-color: rgb(14, 247, 150);
+    color:blue;
+   
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+#div2{
+    height: 100vh;
+    width: 30%;
+    border:1px double red;
+    margin: 20px 20px;
+    background-color: yellow;
+}
+#cat{
+    color: rgb(255, 0, 157);
+    font-weight:bolder;
+    font-size: larger;
+    padding:10px 0px 0px 10px;
+}
+b{
+    color: rgb(235, 64, 12);
+}
+#des{
+    text-align:justify;
+    padding:10px 10px;
+    color: rgb(20, 22, 22);
+}
+img{
+    padding: 10px 0px 0px 50px;
+}
+
+#id{
+    padding: 0px 0px 0px 10px;
+} */
+
+/* !----------------------------- */
+/* Parent Container */
+#box1 {
+    background-color: #e9cbe7;
+    color: blue;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    animation: fadeIn 1s ease-in-out;
+}
+#box1:hover{
+    background-color: #cca7e7;
+}
+
+/* Individual Product Cards */
+#div2 {
+    height: auto;
+    width: 30%;
+    /* border: 2px solid red; */
+    margin: 10px;
+    background-color: #485A93;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(231, 219, 219, 0.2);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out, background-color 0.5s;
+    opacity: 0;
+    animation: slideUp 0.8s ease-out forwards;
+}
+
+/* Card Hover Effect */
+#div2:hover {
+    transform: scale(1.05);
+    box-shadow: 8px 8px 20px rgba(4, 150, 235, 0.3);
+    background-color: #A4C2BA; /* Light gold on hover */
+    
+
+}
+
+/* Category Styling */
+#cat {
+    color: rgb(255, 0, 157);
+    font-weight: bolder;
+    font-size: 1.3em;
+    padding: 10px 0px 0px 10px;
+}
+#cat:hover{
+    color: yellow;
+    transform: scale(1.10);
+}
+
+/* Bold Text */
+b {
+    text-transform: capitalize;
+    text-decoration:wavy;
+    text-decoration-color: blue;
+    color: rgb(235, 64, 12);
+}
+
+/* Description */
+#des {
+    text-align: justify;
+    padding: 10px;
+    color:rgb(255,255,255);
+    transition: color 0.3s ease-in-out;
+
+}
+
+#des:hover {
+    background-color: rgb(199, 195, 195);
+    transform: scale(1.1); 
+
+    color: rgb(0, 100, 255); /* Changes text color on hover */
+}
+
+/* Image Styling */
+img {
+    display: block;
+    margin: 10px auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    transition: transform 0.5s ease-in-out;
+}
+
+/* Image Hover Effect */
+
+/* Hover effect */
+img:hover {
+  transform: scale(1.1) ; /* Zoom + slight rotation */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); /* Add depth */
+  cursor: pointer;
+}
+
+/* ID Styling */
+#id {
+    padding: 0px 0px 0px 10px;
+    font-size: 1rem;
+    color:rgb(255,255,255);
+    font-weight: bold;
+}
+#id:hover{
+    transform: scale(1.1);
+    font-size: larger;
+    color: red;
+}
+
+/* Price */
+#price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: rgb(202, 241, 24);
+    transition: color 0.3s ease-in-out, font-size 0.3s ease-in-out;
+}
+
+#price:hover {
+    color: red;
+    font-size: 1.3rem; /* Increases font size on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #div2 {
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    #div2 {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+/* -------------------------------- */
+/* ✨ ANIMATIONS */
+
+/* Fade-in effect for main container */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Slide-up animation for cards */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
